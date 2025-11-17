@@ -1,1 +1,3 @@
-print("Hello, World!")
+print("Hello")
+def hello():
+return 'Hello'
